@@ -1,6 +1,6 @@
 # 👾 Alisson Ferreira
 
-**`Estudante de Sistemas de Informação e Designer Gráfico/UI/UX`**
+**`Acadêmico em Sistemas de Informação e Designer Gráfico/UI/UX`**
 
 Entusiasta da capacidade humana de se reinventar e criar o que é de sua necessidade. Compartilho, projetos, estudos e ideias sobre UI/UX e Design Gráfico e minha jornada dentro da faculdade no Instagram "[indexalisson.jpeg](https://www.instagram.com/indexalisson.jpeg/)" e no TikTok "[indexalisson.jpeg](https://www.tiktok.com/@indexalisson.jpeg)"
 
