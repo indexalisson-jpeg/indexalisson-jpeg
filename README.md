@@ -73,7 +73,7 @@ Entusiasta da capacidade humana de se reinventar e criar o que é de sua necessi
 
 ### 📊 Estatísticas
 
-[![Alisson's GitHub stats](https://github-readme-stats.vercel.app/api?username=indexalisson-jpeg)](https://github.com/indexalisson-jpeg/github-readme-stats)
+[![Alisson's GitHub stats](https://github-readme-stats.vercel.app/api?username=indexalisson-jpeg)]
 
 <br/>
 
